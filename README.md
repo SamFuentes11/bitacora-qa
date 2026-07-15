@@ -1,1 +1,1 @@
-#Bitácora QA --- Omar Samael Fuentes Romero
+#Bitácora QA --- Omar Fuentes
