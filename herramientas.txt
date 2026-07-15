@@ -1,0 +1,4 @@
+3 herramientas en QA:
+1. Jira
+2. Playwright
+3. Postman
