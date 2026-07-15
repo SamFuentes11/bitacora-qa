@@ -1,3 +1,4 @@
 1. Aprendí a clonar un repositorio de GitHub
 2. A obtener los cambios de un repositorio colaborativo y subir nuevos
 3. Crear un archivo .gitignore que omita subir a un repositorio público ciertos archivos sensibles
+4. Tarea completada
