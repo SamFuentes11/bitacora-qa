@@ -2,4 +2,5 @@
 2. A obtener los cambios de un repositorio colaborativo y subir nuevos
 3. Crear un archivo .gitignore que omita subir a un repositorio público ciertos archivos sensibles
 4. Crear una nueva rama y realizar cambios en los archivos localmente
-5. Tarea completada
+5. Cómo deshacer un cambio realizado en un archivo local
+6. Tarea completada
