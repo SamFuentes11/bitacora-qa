@@ -3,4 +3,5 @@
 3. Crear un archivo .gitignore que omita subir a un repositorio público ciertos archivos sensibles
 4. Crear una nueva rama y realizar cambios en los archivos localmente
 5. Cómo deshacer un cambio realizado en un archivo local
-6. Tarea completada
+6. Resolver conflictos al fusionar cambios de otra rama local
+El archivo no se ha generado correctamente, favor de modificarlo.
